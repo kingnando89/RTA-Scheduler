@@ -1,0 +1,26 @@
+rta-scheduler/
+│
+├── server/
+│   ├── server.js
+│   ├── package.json
+│   ├── .env.example
+│   ├── models/
+│   │   ├── User.js
+│   │   └── Reservation.js
+│   └── middleware/
+│       └── auth.js
+│
+├── client/
+│   ├── package.json
+│   ├── vite.config.js
+│   ├── .env.example
+│   └── src/
+│       ├── main.jsx
+│       ├── App.jsx
+│       ├── api.js
+│       ├── components/
+│       │   ├── Calendar.jsx
+│       │   └── Admin.jsx
+│       └── firebase.js
+│
+└── README.md
